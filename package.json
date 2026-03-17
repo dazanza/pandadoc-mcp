@@ -1,0 +1,17 @@
+{
+  "name": "pandadoc-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for PandaDoc API - document creation and management",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["mcp", "pandadoc", "documents", "contracts"],
+  "author": "David Azanza",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^4.3.6"
+  }
+}
